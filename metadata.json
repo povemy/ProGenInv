@@ -1,0 +1,5 @@
+{
+  "name": "ProGen Invoice",
+  "description": "A professional, highly customizable invoice generator with theming, JSON persistence, and pixel-perfect printing.",
+  "requestFramePermissions": []
+}
